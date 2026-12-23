@@ -124,15 +124,6 @@ The comparison uses the trained agent's evaluation results, not its training res
 
 Training and performance comparison charts are exported to the [`result/`](result/) directory as PNG images and/or interactive HTML files. These visualize episode rewards, steps, success rates, and the comparison between the random and trained policies.
 
-[Reward per Episode](result\reward_per_episode.png)
-[Steps per Episode](result\steps_per_episode.png)
-[Random Agent Success Rate](result\success_rate.png)
-[Q-Learning Agent Training Reward per Episode](result\q_learning_training_reward_per_episode.png)
-[Q-Learning Agent Training Steps per Episode](result\q_learning_training_steps_per_episode.png)
-[Q-Learning Agent Training Success Rate](result\q_learning_training_success_rate.png)
-[Average Reward Comparison](result\Average Reward Comparison.png)
-[Average Steps Comparison](result/Average Steps Comparison.png)
-[verage Success Comparison](result\Average Success Comparison.png)
 
 ## Getting Started
 
